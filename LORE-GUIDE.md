@@ -31,7 +31,7 @@ Flag these in the PR description under "Needs Chance's call", and leave them out
 - Posts that threaten or invite harm to a real person.
 - Posts that could identify or target a private individual.
 
-Items already held (not on the site): Alanis Morissette, Quentin Tarantino (feet), Viggo Mortensen, Ryan Reynolds, Kevin Spacey, James Woods, J. K. Rowling, Donald Trump, Maggie Smith, Tapio Koskinen, Tilly Norwood (creators), Winona Ryder, Harrison Ford, Sandra Bullock, Mel Gibson, Werner Herzog.
+Posts already held are listed by post ID in `data/held_posts.json`. Do not write about them in articles unless Chance approves. (The Marquee Archive mirrors the account's own public posts verbatim, so it is unaffected.)
 
 ## Structure
 

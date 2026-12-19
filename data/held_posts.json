@@ -1,0 +1,81 @@
+{
+ "note": "Post IDs (rkeys) withheld from articles pending the maintainer's decision. Reasons: 'allegation' = serious or sexual allegation about a real, living person; 'violence' = threat or harm involving a real person; 'death' = death or presumed death of a real person.",
+ "posts": [
+  {
+   "rkey": "3ljnyvqfonc2k",
+   "reason": "allegation"
+  },
+  {
+   "rkey": "3lktjlzkvdo2f",
+   "reason": "allegation"
+  },
+  {
+   "rkey": "3mzpxbcxhqw2k",
+   "reason": "allegation"
+  },
+  {
+   "rkey": "3lk27ynmbt22t",
+   "reason": "violence"
+  },
+  {
+   "rkey": "3ljvg2anckk2o",
+   "reason": "allegation"
+  },
+  {
+   "rkey": "3mzblwsht5u2d",
+   "reason": "allegation"
+  },
+  {
+   "rkey": "3lm7xxfkcvy2q",
+   "reason": "death"
+  },
+  {
+   "rkey": "3mz45lstwvh2g",
+   "reason": "allegation"
+  },
+  {
+   "rkey": "3mye6lu5cec2g",
+   "reason": "violence"
+  },
+  {
+   "rkey": "3lxmlkshqnc2k",
+   "reason": "death"
+  },
+  {
+   "rkey": "3llu7nxsqj727",
+   "reason": "allegation"
+  },
+  {
+   "rkey": "3n2qxf5x33a2v",
+   "reason": "death"
+  },
+  {
+   "rkey": "3mjb3vrwyla2y",
+   "reason": "violence"
+  },
+  {
+   "rkey": "3lslnqacgk22x",
+   "reason": "allegation"
+  },
+  {
+   "rkey": "3ll32yrbdvc25",
+   "reason": "allegation"
+  },
+  {
+   "rkey": "3lofcwmdafe2q",
+   "reason": "violence"
+  },
+  {
+   "rkey": "3ljb43efw3s2t",
+   "reason": "allegation"
+  },
+  {
+   "rkey": "3ll5roammiq2j",
+   "reason": "allegation"
+  },
+  {
+   "rkey": "3ljnyupt3ec2k",
+   "reason": "violence"
+  }
+ ]
+}
