@@ -1,0 +1,10 @@
+{{ define "main" }}
+<article class="home">
+  <h1>{{ .Site.Title }}</h1>
+  {{ .Content }}
+  <h2>Browse by category</h2>
+  <ul class="category-grid">
+    {{ range .Site.Sections.ByWeight }}<li><a href="{{ .RelPermalink }}"><strong>{{ .Title }}</strong></a>{{ with .Params.blurb }}<br><span class="summary">{{ . }}</span>{{ end }}</li>{{ end }}
+  </ul>
+</article>
+{{ end }}

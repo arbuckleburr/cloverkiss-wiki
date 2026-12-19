@@ -1,0 +1,11 @@
+{{ define "main" }}
+<article>
+  <h1>{{ .Title }}</h1>
+  {{ .Content }}
+  {{ if and .Pages (not .Params.hide_list) }}
+  <ul class="page-list">
+    {{ range .Pages.ByTitle }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ with .Params.blurb }} <span class="summary">- {{ . }}</span>{{ end }}</li>{{ end }}
+  </ul>
+  {{ end }}
+</article>
+{{ end }}

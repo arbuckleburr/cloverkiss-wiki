@@ -1,0 +1,15 @@
+{{ define "main" }}
+<article>
+  <h1>{{ .Title }}</h1>
+  {{ with .Params.infobox }}
+  <aside class="infobox">
+    <div class="infobox-title">{{ $.Title }}</div>
+    <table>
+    {{ range . }}<tr><th>{{ index . 0 }}</th><td>{{ index . 1 | $.RenderString }}</td></tr>{{ end }}
+    </table>
+  </aside>
+  {{ end }}
+  {{ .Content }}
+  {{ if and .Parent (not .Parent.IsHome) }}<p class="category">Category: <a href="{{ .Parent.RelPermalink }}">{{ .Parent.Title }}</a></p>{{ end }}
+</article>
+{{ end }}

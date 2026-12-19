@@ -1,0 +1,15 @@
+baseURL = "https://cloverkisscinema.club/"
+locale = "en-US"
+title = "The Clover Kiss Encyclopedia"
+disableKinds = ["taxonomy", "term", "RSS"]
+enableRobotsTXT = true
+pagination.pagerSize = 200
+
+[markup.goldmark.renderer]
+unsafe = true
+
+[params]
+description = "The official reference work of Clover Kiss Cinema, Texas' finest six-seat cinema."
+
+[markup.goldmark.extensions]
+typographer = false

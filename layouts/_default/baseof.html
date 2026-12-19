@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }} - {{ .Site.Title }}{{ end }}</title>
+<meta name="description" content="{{ .Site.Params.description }}">
+<link rel="stylesheet" href="{{ "css/wiki.css" | relURL }}">
+</head>
+<body>
+<header class="site-header">
+  <a class="site-title" href="{{ .Site.Home.RelPermalink }}">🍀 {{ .Site.Title }}</a>
+  <nav>
+    {{ range where .Site.RegularPages "Section" "" }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}
+    {{ range .Site.Sections.ByWeight }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}
+  </nav>
+</header>
+<main class="page">
+{{ block "main" . }}{{ end }}
+</main>
+<footer class="site-footer">
+  {{ partial "satire-notice.html" . }}
+</footer>
+</body>
+</html>
