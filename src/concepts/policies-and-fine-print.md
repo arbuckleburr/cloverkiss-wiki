@@ -19,3 +19,5 @@ The following policies of [[Clover Kiss Cinema]] have been announced on the marq
 - **Emergencies.** In case of fire, do not use the fire exits; they lead to a back alley.{{< p "3lno2fkxoxu27" >}}
 - **Shadow puppets.** Prohibited since August 2025, after having been funny the first few times.{{< p "3lw4spcu6kg2e" >}}
 - **Box office hours.** The box office is open noon to 8 p.m.; the rest of the time it is reserved for crying.{{< p "3lvei3f2mfw25" >}}
+
+See also [[Patron Conduct]], [[Promotions and Offers]], and [[Legal and Regulatory Matters]].

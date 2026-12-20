@@ -21,3 +21,24 @@ blurb: "The cinema's recurring trivia feature."
 - James Woods is an asshole.{{< p "3mz45lstwvh2g" >}}
 
 See [[Celebrity Appearances]] for more.
+
+## Further Movie Factz
+
+- *The Shape of Water* never says what the shape of water is, "which is kind of a rip-off."{{< p "3ljqkmhvh222e" >}}
+- In *The Rock* (1996), green Jell-O was used for the sarin liquid, because green Jell-O is worse than sarin gas.{{< p "3lli2jite462q" >}}
+- *Star Wars: Episode II – Attack of the Clones* is not a documentary.{{< p "3llorrjlm4v2j" >}}
+- Tom Green, star of *Freddy Got Fingered*, is a person people occasionally mentioned twenty years ago.{{< p "3lnljwm3jhx2k" >}}
+- C-3PO did 9/11.{{< p "3loeusa4hpm2j" >}}
+- Michael Moore's documentaries have been influential in getting people to ignore Michael Moore.{{< p "3lp4z7xulq52s" >}}
+- Darth Vader from *Star Wars* turns out to have been the bad guy all along.{{< p "3lrbptxvo3n2x" >}}
+- That's not how you train a dragon.{{< p "3ls22ihdwlb2r" >}}
+- *Footloose* is actually a debilitating muscle condition, but the producers decided that would have been too depressing to film.{{< p "3ltcbwrgirq2x" >}}
+- There is no rule that says a dog can't be a superhero.{{< p "3lti4vljprn2w" >}}
+- *The Goonies* couldn't be made today because those kids grew up.{{< p "3lxkv55zbxn2n" >}}
+- The scenes in *Fargo* where William H. Macy wears a hat are not CGI.{{< p "3lynbmrtivm2d" >}}
+- The song "Breakfast at Tiffany's" was originally recorded in 1961 for the movie but was cut for being too shallow.{{< p "3mxdcpl7f2s2n" >}}
+- Brando is considered a great Method actor, but few know that the whale in *Free Willy* stayed in character for the entire production.{{< p "3lkllasmf4s2j" >}}
+- If you start *The Shining* at the same time as Fleetwood Mac's *Rumours*, you will not be able to hear the movie very well.{{< p "3l5kmfyhy5q2r" >}}
+- François Truffaut said of his most famous film that he always regretted not saving the title for a porn movie he wanted to direct.{{< p "3ljxkoizeys24" >}}
+- The shark in *Jaws* was named Bruce, which is why the mayor did not think it was a big deal.{{< p "3lbbo4u5efc24" >}}
+- *The Apple Dumpling Gang* has no apples or dumplings in it.{{< p "3lchaeumjtk23" >}}
