@@ -15,3 +15,10 @@ blurb: "Other businesses in town, and the competition."
 - **China Express.** Stores surplus fortune cookies in the cinema's bathroom; the cinema has been using theirs.{{< p "3n27556vovl2u" >}}
 - **A local Mexican restaurant.** Offered to pay for a screening of *Pink Floyd: The Wall* because of its "amazing sense of humor."{{< p "3lugcimunvi27" >}}
 - **A convenience store down the road.** Sells cheaper snacks, but "they'll never love you like we do."{{< p "3lziwqvs46j2m" >}}
+
+## Further record
+
+- When flood water entered the building, a competitor posted "Don't drown. Turn around." The cinema noted it.{{< p "3lse4dokxco2t" >}}
+- To the competitor Movie Town: "No, your receipts are gross!"{{< p "3ludrzpa7s62q" >}}
+- "We're not at war with our competitors so much as we are a threat to their safety."{{< p "3lzhadbaak22s" >}}
+- Nerds are said to like apples because doctors are their rivals for nerd dominance.{{< p "3llkvv6wea22v" >}}

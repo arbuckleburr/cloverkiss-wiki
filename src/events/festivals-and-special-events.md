@@ -16,3 +16,16 @@ blurb: "Film festivals, marathons, and promotions."
 - **ErnestFest (Oct 2025).** Patrons showed insufficient interest.{{< p "3m2tookuuhg2w" >}}
 - **Transformers saga (Oct 2026).** All of them; Autobot costume required.{{< p "3mybv2pyzh22q" >}}
 - **Stephen King Fest (Dec 2026).** A Dean Koontz Fest is scheduled next, "a great 90 minutes."{{< p "3n3yurzdjnv2l" >}}
+
+## Further record
+
+See also [[Programming]].
+
+- **Student film festival, March 2025.** It opened with 6-year-old Cammy Grinnell's documentary *What Is Mommy Burning in the Shed: A Girl's Search for Her Missing Father*.{{< p "3lk7funrqgc2k" >}} A later student festival was canceled after angry parents called the police on a 3-year-old filmmaker.{{< p "3n3fnbnyfnl2y" >}}
+- **Lovecraft festival.** The first annual festival began in March 2025 and concluded when the insurer would not cover interdimensional insanity.{{< p "3ll56j3hzba2c" >}}{{< p "3llgtc4ief52f" >}}
+- **5k fun run.** A *Marathon Man*-themed fundraiser; the winner gets free dental work.{{< p "3ll5lhp3oou2f" >}}
+- **Cancelled festivals.** Jason Biggs, Craig Sheffer, and Renny Harlin.{{< p "3lmarylgrlj23" >}}{{< p "3n2f4jkste52a" >}}{{< p "3ltoub5wy7l2j" >}}
+- **Conjuring festival.** "Conjury Duty."{{< p "3lz2g2kxdmc2p" >}}
+- **John Wick marathon.** "9mm in 35mm."{{< p "3mz3rud2mrg2k" >}}
+- **Stephen King Fest, December 2026.** The cinema called it a success and scheduled a Dean Koontz Fest for the next month.{{< p "3n3yurzdjnv2l" >}}
+- **Opinion.** "Our film festivals are more like orgies but with no sex and lots of popcorn."{{< p "3lzlh7tmaeg2a" >}}

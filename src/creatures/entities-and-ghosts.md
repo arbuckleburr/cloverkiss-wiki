@@ -13,3 +13,12 @@ blurb: "What lives in the cinema that was once not alive, or never was."
 - **The Gentleman.** The cinema denies any connection.{{< p "3lm6opo7p7223" >}}
 - **The strange beast out front.** Asks to see tickets. The cinema is trying to send it back to its plane of existence.{{< p "3ll2uca5tak2j" >}}
 - **Santa.** In December 2026 a Santa appeared in the lobby and refuses to leave. Do not sit on his lap.{{< p "3n4ki2hcgth22" >}}
+
+## Further record
+
+- The sixth seat is discounted whenever *The Sixth Sense* is shown, "because it's haunted."{{< p "3losxe2w42q26" >}}
+- Ghostbusting got out of hand one night in March 2025, leaving sticky goo hazards on the floor.{{< p "3lktcvgvz5q2r" >}}
+- The cinema will send the ghost girl from *The Ring* to the house of anyone who blocks it.{{< p "3lmwm5z3wmx23" >}}
+- The blood in the theater is there to scare the ghosts.{{< p "3lqhr5iwizx2n" >}}
+- The cinema reports that *Ghostbusters* was originally titled *Polterheist*.{{< p "3m23e2n5qrc2g" >}}
+- The entities declined to be summoned during *The Fog*, on legal advice.{{< p "3lkckoit2lc2z" >}}
