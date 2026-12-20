@@ -25,5 +25,7 @@ A partial list of incidents at [[Clover Kiss Cinema]], in order. [[The Incident]
 | Oct 2026 | The cinema rents its space for a cult's "party night," which it will not do again.{{< p "3myscgoymd32v" >}} |
 | Oct 2026 | Beet juice incident during *The Shining* cancels all 4D screenings.{{< p "3mxp6lnrasc2n" >}} |
 | Oct 2026 | [[Jorge]] descends into [[The Sinkhole]].{{< p "3myz24wew4b2r" >}} |
+| Nov-Dec 2026 | The cinema's pitcher is stolen, allegedly by a reviewer. See [[The Brita Pitcher Saga]]. |
+| Dec 2026 | Security cameras record an event in the restroom resembling the knife fight in *Eastern Promises*.{{< p "3n3sew4sj342j" >}} |
 | Dec 2026 | The local slaughterhouse donates 3,000 gallons of pig blood; patrons vote on its use.{{< p "3n4y3vxg2vg2d" >}} |
 | Dec 2026 | A pulsing substance appears on the floor; the cinema hopes it stops.{{< p "3n52meu7mix27" >}} |

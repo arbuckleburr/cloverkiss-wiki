@@ -15,4 +15,9 @@ blurb: "The cinema's recurring trivia feature."
 - *Who's Afraid of Virginia Woolf?* has nothing to do with Virginia or wolves.{{< p "3mxn7faprtt2n" >}}
 - *Evil Dead Burn* was filmed in front of a live studio audience.{{< p "3mqfkm2sozu2s" >}}
 
+- Harrison Ford was originally cast as Darth Vader, but the leather pants kept chafing his groin.{{< p "3ll32yrbdvc25" >}}
+- To prepare for *Eastern Promises*, Viggo Mortensen cooked, rode his bike, and stabbed customers at PetSmart, all naked.{{< p "3lk27ynmbt22t" >}}
+- The producers of *American Beauty* had to ask Kevin Spacey to stop masturbating after filming the shower scene.{{< p "3mzblwsht5u2d" >}}
+- James Woods is an asshole.{{< p "3mz45lstwvh2g" >}}
+
 See [[Celebrity Appearances]] for more.

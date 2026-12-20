@@ -26,6 +26,6 @@ Pop memorized every price in 1973, so any total he quotes is the original price.
 
 ## Health and status
 
-The doctor says the movies hold a special place in Pop's heart, and that it is a terminal condition.{{< p "3lvsqtowkq62p" >}} In September 2025 he was reported to be showing up and doing a good job, which the cinema called a "Face/Off situation."{{< p "3lyll74zu642p" >}} In October 2026 the cinema reported that late nights bring back memories for Pop, but not his own.{{< p "3mybxigxttk22" >}} All 4D screenings were cancelled after the beet juice incident during *The Shining*.{{< p "3mxp6lnrasc2n" >}}
+The doctor says the movies hold a special place in Pop's heart, and that it is a terminal condition.{{< p "3lvsqtowkq62p" >}} In September 2025 he was reported to be showing up and doing a good job, which the cinema called a "Face/Off situation."{{< p "3lyll74zu642p" >}} In October 2026 the cinema reported that late nights bring back memories for Pop, but not his own.{{< p "3mybxigxttk22" >}} In October 2026 the cinema reported that J. K. Rowling may or may not have hired a hitman to assassinate him after he won an argument with her on social media.{{< p "3mye6lu5cec2g" >}} All 4D screenings were cancelled after the beet juice incident during *The Shining*.{{< p "3mxp6lnrasc2n" >}}
 
 See also: [[Jorge]], [[The Projection Booth]], [[Concessions]].

@@ -2,7 +2,7 @@
 
 An in-universe encyclopedia for Clover Kiss Cinema, the satirical six-seat art house cinema at [@cloverkisscinema.club](https://bsky.app/profile/cloverkisscinema.club).
 
-This site is a work of satire and fiction.
+This site is a work of satire and fiction. Please consult your dictionary and chill.
 
 ## Build
 
