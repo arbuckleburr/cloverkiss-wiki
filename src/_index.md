@@ -8,3 +8,5 @@ No refunds are available for time spent reading it.
 **Start here:** [[Clover Kiss Cinema]] · [[The Six Seats]] · [[Pop Crenshaw]] · [[Jorge]] · [[The Sinkhole]] · [[Notable Incidents]] · [[Timeline]]
 
 **Reference pages:** [[Programming]] · [[Patron Conduct]] · [[Promotions and Offers]] · [[Opinions and Rulings]] · [[Facilities and Fixtures]] · [[Legal and Regulatory Matters]] · [[Staffing and Employment]] · [[Notices and Announcements]] · [[Concessions]] · [[Movie Factz]] · [[Celebrity Appearances]]
+
+**Longer articles:** [[Jorge's Descent]] · [[The Lovecraft Festival]] · [[The Social Media Intern]] · [[Stephen King and the Cinema]] · [[Uwe Boll]] · [[The Die Hard Question]] · [[The Brita Pitcher Saga]]

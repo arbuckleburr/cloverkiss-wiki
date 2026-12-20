@@ -67,3 +67,5 @@ See also: [[Jorge]], [[The Projection Booth]], [[Concessions]].
 - He dared [[Jorge]] to prove he could make the chasm jump from *Cabin in the Woods*.{{< p "3l5lb7d2uml2r" >}}
 - A promotion offered free admission to *Mickey 17* to anyone who could stump him with "finish this Lea Thompson line from *Space Camp* (1986)."{{< p "3lka27jhphw22" >}}
 - When he installed seat F behind the screen, everyone said he was crazy; the raccoons living under it have proven adept at crowd control.{{< p "3myyj5deyj72v" >}}
+
+See also [[The Die Hard Question]].

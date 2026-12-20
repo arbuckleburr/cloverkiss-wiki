@@ -29,3 +29,5 @@ See also [[Programming]].
 - **John Wick marathon.** "9mm in 35mm."{{< p "3mz3rud2mrg2k" >}}
 - **Stephen King Fest, December 2026.** The cinema called it a success and scheduled a Dean Koontz Fest for the next month.{{< p "3n3yurzdjnv2l" >}}
 - **Opinion.** "Our film festivals are more like orgies but with no sex and lots of popcorn."{{< p "3lzlh7tmaeg2a" >}}
+
+See also [[The Lovecraft Festival]] and [[Stephen King and the Cinema]].

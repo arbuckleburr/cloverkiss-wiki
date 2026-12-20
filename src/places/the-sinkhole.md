@@ -14,3 +14,5 @@ See also: [[The Basement]], [[The Portal]].
 - Patrons say that seat 6 is especially spooky in October. The cinema suggests they have not seen the sinkhole.{{< p "3mxqey3l5yy2d" >}}
 - On November 4, 2026, a note from [[Jorge]] arrived after several days: "Let's turn this sinkhole into a sinkhome."{{< p "3mzh34mvurw2k" >}}
 - On Thanksgiving 2026, Jorge still had not come back from the sinkhole.{{< p "3n37wtft2un22" >}}
+
+See also [[Jorge's Descent]].

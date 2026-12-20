@@ -123,7 +123,7 @@ After the October 10, 2025 post, nothing until April 2, 2026: "Don't tell anyone
 
 ## Shocktober 2026 and the Sinkhole (October-November 2026)
 
-The ghost of the social media intern takes over the marquee on October 4, 2026. The marquee reads YOU CAN SEE EVERYTHING; [[Jorge]] descends into [[The Sinkhole]]; the cinema begins its feud with [[Andy]] (see [[The Brita Pitcher Saga]]). See [October 2026](/archive/2026-10/) and [November 2026](/archive/2026-11/).
+The ghost of the social media intern takes over the marquee on October 4, 2026. The marquee reads YOU CAN SEE EVERYTHING; [[Jorge]] descends into [[The Sinkhole]] (see [[Jorge's Descent]]); the cinema begins its feud with [[Andy]] (see [[The Brita Pitcher Saga]]). See [October 2026](/archive/2026-10/) and [November 2026](/archive/2026-11/).
 
 - **Oct 4.** The cinema reports that it lost its social media intern in a tragic projection room-related accident, and that his ghost will take the reins for Halloween.{{< p "3mx3d4vdy422v" >}}
 - **Oct 8.** The marquee has not worked for weeks; the bat signal is projected to start each movie.{{< p "3mxdcxqx7gk2n" >}}

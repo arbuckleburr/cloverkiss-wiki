@@ -11,3 +11,5 @@ blurb: "Recurring nights and house customs."
 - **Movie Mashup.** Weekly spliced films, such as *Tell Me about the Rabbits, HAL*.{{< p "3lk4op6sd562f" >}}
 - **Bring Your Own Ayahuasca Night.** Held with *The Road*; not the wacky event expected.{{< p "3ltyw5agjj22r" >}}
 - **Horoscopes.** Every sign's advice: you should go to the movies.{{< p "3ls4kwngndw2b" >}}
+
+See also [[The Die Hard Question]].

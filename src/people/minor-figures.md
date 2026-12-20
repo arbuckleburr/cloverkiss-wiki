@@ -31,3 +31,5 @@ A directory of people mentioned on the marquee who have not yet earned their own
 
 - **The summer intern (2025).** After a talk with the cinema, he no longer says "24/7" and flexes his biceps when asked if *Weapons* will be shown.{{< p "3lv44nebpkv2c" >}}
 - **Santa (December 2026).** Patrons are asked not to sit on Santa's lap. The cinema has no idea where he came from, and he refuses to leave.{{< p "3n4ki2hcgth22" >}}
+
+See also [[The Social Media Intern]].

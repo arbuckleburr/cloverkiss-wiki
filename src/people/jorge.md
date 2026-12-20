@@ -49,3 +49,5 @@ See also: [[Notable Incidents]], [[Fight Club Denial]].
 - He was out of town when the cinema declared September Kiss a Moviegoer Month.{{< p "3lznxoqrkh52d" >}}
 - In October 2026 he cannot be trusted.{{< p "3mxsastkze22j" >}} In 4DX *Whalefall* showings he can make squishy mouth noises in only one ear at a time.{{< p "3myq3znx6yv2s" >}}
 - In November 2026 the cinema asked whether anyone had seen him.{{< p "3n2wmgpi7372l" >}}
+
+See also [[Jorge's Descent]].
