@@ -9,4 +9,4 @@ No refunds are available for time spent reading it.
 
 **Reference pages:** [[Programming]] · [[Patron Conduct]] · [[Promotions and Offers]] · [[Opinions and Rulings]] · [[Facilities and Fixtures]] · [[Legal and Regulatory Matters]] · [[Staffing and Employment]] · [[Notices and Announcements]] · [[Concessions]] · [[Movie Factz]] · [[Celebrity Appearances]]
 
-**Longer articles:** [[Jorge's Descent]] · [[The Lovecraft Festival]] · [[The Social Media Intern]] · [[Stephen King and the Cinema]] · [[Uwe Boll]] · [[The Die Hard Question]] · [[The Brita Pitcher Saga]]
+**Longer articles:** [[Jorge's Descent]] · [[The Lovecraft Festival]] · [[The Social Media Intern]] · [[Stephen King and the Cinema]] · [[Uwe Boll]] · [[The Die Hard Question]] · [[The Brita Pitcher Saga]] · [[Dune at the Cinema]] · [[Star Wars at the Cinema]] · [[Saw Promotions]] · [[Godzilla Week]] · [[Holidays and Observances]] · [[Online Reviews and Reputation]] · [[Jorge's Cybertruck]]

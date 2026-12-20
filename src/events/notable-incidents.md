@@ -19,7 +19,7 @@ A partial list of incidents at [[Clover Kiss Cinema]], in order. [[The Incident]
 | Mar 2025 | A "tribble petting zoo" turns out to be raccoons.{{< p "3lkoio5uz7k2o" >}} |
 | Mar 2025 | The Lovecraft festival, ended because insurance does not cover interdimensional insanity.{{< p "3llgtc4ief52f" >}} |
 | May 2025 | An alley incident, described as a recreation of Sonny Corleone's death.{{< p "3lp7joppbsv27" >}} |
-| Aug 2025 | The salmonella outbreak, after children ran a lemonade stand at concessions.{{< p "3lxp3zpxf4e2k" >}} |
+| Aug 2025 | The salmonella outbreak, after children ran a lemonade stand at concessions.{{< p "3lxpw2ynocy2y" >}} |
 | Sept 2025 | A rival cinema burns. The cinema has an alibi.{{< p "3lyps3p35nj2y" >}} |
 | Sept 2025 | Two Mormon missionaries do not care for *One Battle After Another*.{{< p "3lzggbyi5q52p" >}} |
 | Oct 2026 | The cinema rents its space for a cult's "party night," which it will not do again.{{< p "3myscgoymd32v" >}} |
@@ -27,5 +27,5 @@ A partial list of incidents at [[Clover Kiss Cinema]], in order. [[The Incident]
 | Oct 2026 | [[Jorge]] descends into [[The Sinkhole]].{{< p "3myz24wew4b2r" >}} |
 | Nov-Dec 2026 | The cinema's pitcher is stolen, allegedly by a reviewer. See [[The Brita Pitcher Saga]]. |
 | Dec 2026 | Security cameras record an event in the restroom resembling the knife fight in *Eastern Promises*.{{< p "3n3sew4sj342j" >}} |
-| Dec 2026 | The local slaughterhouse donates 3,000 gallons of pig blood; patrons vote on its use.{{< p "3n4y3vxg2vg2d" >}} |
+| Dec 2026 | The local slaughterhouse donates 3,000 gallons of pig blood; patrons vote on its use.{{< p "3n4x2f2umvv27" >}} |
 | Dec 2026 | A pulsing substance appears on the floor; the cinema hopes it stops.{{< p "3n52meu7mix27" >}} |
